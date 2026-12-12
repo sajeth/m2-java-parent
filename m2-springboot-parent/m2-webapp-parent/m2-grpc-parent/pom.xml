@@ -28,6 +28,8 @@
         <kr.motvd.plugin>1.7.1</kr.motvd.plugin>
         <!-- Source: https://mvnrepository.com/artifact/org.xolstice.maven.plugins/protobuf-maven-plugin -->
         <protobuf.maven.plugin>0.6.1</protobuf.maven.plugin>
+        <!-- Source: https://mvnrepository.com/artifact/com.thoughtworks.xstream/xstream -->
+        <xstream.version>1.4.21</xstream.version>
     </properties>
     <dependencyManagement>
         <dependencies>
@@ -38,8 +40,11 @@
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
-
-            <!-- GHSA-72hv-8253-57qq override re-asserted after spring-grpc-dependencies import (version defined in m2-springboot-parent) -->
+            <dependency>
+                <groupId>com.thoughtworks.xstream</groupId>
+                <artifactId>xstream</artifactId>
+                <version>${xstream.version}</version>
+            </dependency>
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>
                 <artifactId>jackson-core</artifactId>
