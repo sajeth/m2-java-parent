@@ -38,6 +38,13 @@
     </properties>
 
     <dependencies>
+        <!-- Classpath scanner for reflective JUnit coverage over all main classes -->
+        <dependency>
+            <groupId>io.github.classgraph</groupId>
+            <artifactId>classgraph</artifactId>
+            <version>${classgraph.version}</version>
+            <scope>test</scope>
+        </dependency>
         <dependency>
             <groupId>io.github.sajeth</groupId>
             <artifactId>clean-architecture-common</artifactId>
@@ -179,6 +186,12 @@
         <dependency>
             <groupId>net.serenity-bdd</groupId>
             <artifactId>serenity-cucumber</artifactId>
+            <version>${serenity.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>net.serenity-bdd</groupId>
+            <artifactId>serenity-junit5</artifactId>
             <version>${serenity.version}</version>
             <scope>test</scope>
         </dependency>

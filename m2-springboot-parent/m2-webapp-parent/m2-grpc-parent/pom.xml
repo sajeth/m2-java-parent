@@ -24,6 +24,10 @@
         <protobuf.version>0.6.1</protobuf.version>
         <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-aivision -->
         <oci.java.sdk.aivision.version>3.104.0</oci.java.sdk.aivision.version>
+        <!-- Source: https://mvnrepository.com/artifact/kr.motd.maven/os-maven-plugin -->
+        <kr.motvd.plugin>1.7.1</kr.motvd.plugin>
+        <!-- Source: https://mvnrepository.com/artifact/org.xolstice.maven.plugins/protobuf-maven-plugin -->
+        <protobuf.maven.plugin>0.6.1</protobuf.maven.plugin>
     </properties>
     <dependencyManagement>
         <dependencies>
