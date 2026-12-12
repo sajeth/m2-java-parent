@@ -215,10 +215,7 @@
             <artifactId>resilience4j-reactor</artifactId>
             <scope>compile</scope>
         </dependency>
-        <!-- Spring AOP for logging aspects -->
 
-
-        <!-- Spring Retry for 401 handling -->
         <dependency>
             <groupId>org.springframework.retry</groupId>
             <artifactId>spring-retry</artifactId>
@@ -228,7 +225,6 @@
 
     <dependencyManagement>
         <dependencies>
-            <!-- Override all Netty artifacts via BOM: CVE-2026-42581 (CVSS 9.8), CVE-2026-42587 (7.5), CVE-2026-42578 (7.5), CVE-2026-42580 (6.5) -->
             <dependency>
                 <groupId>io.netty</groupId>
                 <artifactId>netty-bom</artifactId>
@@ -236,20 +232,16 @@
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
-
-            <!-- GHSA-72hv-8253-57qq override re-asserted after netty-bom import (version defined in m2-springboot-parent) -->
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>
                 <artifactId>jackson-core</artifactId>
                 <version>${fasterxml.jackson.version}</version>
             </dependency>
-            <!-- Override transitive jackson-core (3.x) from mapstruct: GHSA-72hv-8253-57qq / CVE-2026-29062 -->
             <dependency>
                 <groupId>tools.jackson.core</groupId>
                 <artifactId>jackson-core</artifactId>
                 <version>${jackson.version}</version>
             </dependency>
-            <!-- Override transitive pebble from gatling: CVE-2025-1686 (LFI, CVSS 4.9), fixed in 3.2.4 -->
             <dependency>
                 <groupId>io.pebbletemplates</groupId>
                 <artifactId>pebble</artifactId>

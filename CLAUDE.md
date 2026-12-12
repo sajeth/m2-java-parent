@@ -190,9 +190,9 @@ and actionlint. Open in VS Code with the Dev Containers extension or on GitHub C
 
 ## Reproducible Builds
 
-`project.build.outputTimestamp` is set in the root POM so that Maven produces byte-identical JARs and POMs from the same
-source tree. The `maven-artifact-plugin:buildinfo` goal records build metadata to `target.nosync/*.buildinfo` on every
-`verify` run.
+`project.build.outputTimestamp` is generated at the start of each build as the current UTC time. Set
+`SOURCE_DATE_EPOCH` to epoch seconds to pin that timestamp and reproduce a previous build. The
+`maven-artifact-plugin:buildinfo` goal records build metadata to `target.nosync/*.buildinfo` on every `verify` run.
 
 The `license-maven-plugin` (configured in root `pluginManagement`) can generate a `THIRD-PARTY.txt` listing transitive
 dependency licenses:
