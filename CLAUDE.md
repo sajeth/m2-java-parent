@@ -102,8 +102,8 @@ consumers.
 
 - `tools.jackson.core` (3.x) — `jackson.version`; used by Spring Boot 4.x
 - `com.fasterxml.jackson.core:jackson-annotations` **2.22+** — shared annotation jar (`JsonApplyView`)
-- `com.fasterxml.jackson.core` (2.x core/databind) — `fasterxml.jackson.version` for transitive leftovers
-  (springdoc, Serenity, jjwt). Fat jars exclude jackson2 core/databind so they are not dual-shipped.
+- `com.fasterxml.jackson.core` (2.x core/databind) — `fasterxml.jackson.version` for transitive leftovers (springdoc,
+  Serenity, jjwt). Fat jars exclude jackson2 core/databind so they are not dual-shipped.
 
 Do **not** add per-app `jackson-annotations` pins or spring-boot jackson2 fat-jar excludes — fix the parent instead.
 Do **not** rely on importing `jackson-bom` after `spring-boot-dependencies` (first imported BOM wins).

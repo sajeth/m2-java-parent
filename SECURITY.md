@@ -56,15 +56,15 @@ timeline may extend while waiting for an upstream patch.
 
 This repository uses automated tooling on every pull request and release:
 
-| Tool                                      | Purpose                                                                            |
-|-------------------------------------------|------------------------------------------------------------------------------------|
-| **OWASP Dependency Check**                | Scans all declared and transitive dependencies against the NVD (fails on CVSS ≥ 7) |
-| **Semgrep** (`p/java`, `p/owasp-top-ten`) | SAST scan of POM and CI configuration                                              |
-| **SpotBugs / PMD / Checkstyle**           | Static analysis for inherited Java code quality rules                              |
-| **Dependabot**                            | Fully autonomous: opens, auto-approves, and auto-merges Actions + Maven update PRs (no human review) |
+| Tool                                      | Purpose                                                                                                                           |
+|-------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| **OWASP Dependency Check**                | Scans all declared and transitive dependencies against the NVD (fails on CVSS ≥ 7)                                                |
+| **Semgrep** (`p/java`, `p/owasp-top-ten`) | SAST scan of POM and CI configuration                                                                                             |
+| **SpotBugs / PMD / Checkstyle**           | Static analysis for inherited Java code quality rules                                                                             |
+| **Dependabot**                            | Fully autonomous: opens, auto-approves, and auto-merges Actions + Maven update PRs (no human review)                              |
 | **Weekly dependency upgrade**             | Reads `mvnrepository.com` links above `<properties>` entries, bumps minor/patch on Maven Central, opens a PR with OWASP pre-check |
-| **Weekly latest releases**                | Same property-link scan as above, but allows major bumps                           |
-| **CycloneDX SBOM**                        | Software Bill of Materials attached to every release                               |
+| **Weekly latest releases**                | Same property-link scan as above, but allows major bumps                                                                          |
+| **CycloneDX SBOM**                        | Software Bill of Materials attached to every release                                                                              |
 
 ### Automated `<properties>` version updates
 
@@ -99,12 +99,12 @@ These principles apply to all contributors and are enforced (where automatable) 
 
 ### 1 — Dependency Hygiene
 
-| Principle                                                             | How it is enforced                                                                             |
-|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| Pin every direct dependency to a specific version                     | `dependencyManagement` + `<properties>` with mvnrepository links; Dependabot + weekly property-upgrade PRs |
-| Override transitive dependencies that carry CVEs                      | `<dependencyManagement>` override + inline comment with CVE ID, CVSS score, and fix version    |
-| Never introduce a CVSS ≥ 7 dependency without an accepted suppression | OWASP Dependency Check fails the build at that threshold                                       |
-| Document every CVE suppression                                        | `.github/owasp-suppressions.xml` — each entry must explain risk acceptance and a revisit date  |
+| Principle                                                             | How it is enforced                                                                                                      |
+|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| Pin every direct dependency to a specific version                     | `dependencyManagement` + `<properties>` with mvnrepository links; Dependabot + weekly property-upgrade PRs              |
+| Override transitive dependencies that carry CVEs                      | `<dependencyManagement>` override + inline comment with CVE ID, CVSS score, and fix version                             |
+| Never introduce a CVSS ≥ 7 dependency without an accepted suppression | OWASP Dependency Check fails the build at that threshold                                                                |
+| Document every CVE suppression                                        | `.github/owasp-suppressions.xml` — each entry must explain risk acceptance and a revisit date                           |
 | Both Jackson families need independent patching                       | `tools.jackson` BOM (3.x) + `com.fasterxml.jackson` BOM (2.x) + annotations 2.22+; fat jar drops jackson2 core/databind |
 
 **Comment pattern for every dependency change:**
