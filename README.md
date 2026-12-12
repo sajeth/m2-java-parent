@@ -32,9 +32,9 @@ Full module map: [Wiki · POM Hierarchy](https://github.com/sajeth/m2-java-paren
 
 ```xml
 <parent>
-  <groupId>io.github.sajeth</groupId>
-  <artifactId>m2-commons-parent</artifactId>
-  <version>YYYY.M.R</version>
+    <groupId>io.github.sajeth</groupId>
+    <artifactId>m2-commons-parent</artifactId>
+    <version>YYYY.M.R</version>
 </parent>
 ```
 

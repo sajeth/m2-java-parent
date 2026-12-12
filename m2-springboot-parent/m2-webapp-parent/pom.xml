@@ -40,6 +40,12 @@
     </properties>
 
     <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux-test</artifactId>
+            <scope>testCompile</scope>
+        </dependency>
+
         <!-- Classpath scanner for reflective JUnit coverage over all main classes -->
         <dependency>
             <groupId>io.github.classgraph</groupId>
