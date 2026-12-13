@@ -99,13 +99,19 @@ These principles apply to all contributors and are enforced (where automatable) 
 
 ### 1 — Dependency Hygiene
 
-| Principle                                                             | How it is enforced                                                                                                      |
-|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| Pin every direct dependency to a specific version                     | `dependencyManagement` + `<properties>` with mvnrepository links; Dependabot + weekly property-upgrade PRs              |
-| Override transitive dependencies that carry CVEs                      | `<dependencyManagement>` override + inline comment with CVE ID, CVSS score, and fix version                             |
-| Never introduce a CVSS ≥ 7 dependency without an accepted suppression | OWASP Dependency Check fails the build at that threshold                                                                |
-| Document every CVE suppression                                        | `.github/owasp-suppressions.xml` — each entry must explain risk acceptance and a revisit date                           |
-| Both Jackson families need independent patching                       | `tools.jackson` BOM (3.x) + `com.fasterxml.jackson` BOM (2.x) + annotations 2.22+; fat jar drops jackson2 core/databind |
+| Principle                                                             | How it is enforced                                                                                                              |
+|-----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| Pin every direct dependency to a specific version                     | `dependencyManagement` + `<properties>` with mvnrepository links; Dependabot + weekly property-upgrade PRs                      |
+| Override transitive dependencies that carry CVEs                      | `<dependencyManagement>` override + inline comment with CVE ID, CVSS score, and fix version                                     |
+| Never introduce a CVSS ≥ 7 dependency without an accepted suppression | OWASP Dependency Check fails the build at that threshold                                                                        |
+| Document every CVE suppression                                        | `.github/owasp-suppressions.xml` — each entry must explain risk acceptance and a revisit date                                   |
+| Both Jackson families need independent patching                       | `tools.jackson` BOM (3.x) + `com.fasterxml.jackson` BOM (2.x) + annotations 2.22+; fat jar drops jackson2 core/databind         |
+| Declare a shared dependency once, on the parent                       | If two or more children of the same parent declare the same artifact, move that declaration to the parent and delete the copies |
+
+**Resolving duplicates.** A dependency or managed pin that appears in two or more children of the same parent belongs on
+that parent. Children inherit `<dependencies>` and `<dependencyManagement>`, so delete the copies after the move. If the
+parent then shares that same declaration with one of its siblings, move it up again. Leave a child declaration in place
+only when its scope, classifier, or exclusions differ from the others.
 
 **Comment pattern for every dependency change:**
 

@@ -41,7 +41,6 @@
         <kafka.version>4.4.0</kafka.version>
         <!-- https://mvnrepository.com/artifact/com/fasterxml/jackson/jackson-bom — Jackson 2.x for transitive deps -->
         <fasterxml.jackson.version>2.23.0</fasterxml.jackson.version>
-        <!-- Shared annotations artifact used by Jackson 3; 2.22+ required for JsonApplyView (Boot jackson-2-bom may lag) -->
         <!-- https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-annotations -->
         <fasterxml.jackson.annotations.version>2.23</fasterxml.jackson.annotations.version>
         <!-- https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk18on -->
@@ -62,11 +61,19 @@
         <modelmapper.version>3.2.8</modelmapper.version>
         <!-- https://mvnrepository.com/artifact/io.jsonwebtoken/jjwt-jackson -->
         <io.jsonwebtoken.version>0.13.0</io.jsonwebtoken.version>
+        <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
+        <testcontainers.version>2.0.5</testcontainers.version>
     </properties>
     <dependencyManagement>
 
         <dependencies>
-
+            <dependency>
+                <groupId>org.testcontainers</groupId>
+                <artifactId>testcontainers-bom</artifactId>
+                <version>${testcontainers.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
             <dependency>
                 <groupId>org.springframework.cloud</groupId>
                 <artifactId>spring-cloud-dependencies</artifactId>
@@ -394,6 +401,24 @@
         <dependency>
             <groupId>io.projectreactor</groupId>
             <artifactId>reactor-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Reactive web stack — used by reactive-data and several webapp modules -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+            <scope>compile</scope>
+        </dependency>
+        <!-- Spring Cloud Circuit Breaker with Resilience4j — used by cloud-native and webapp -->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-circuitbreaker-reactor-resilience4j</artifactId>
+            <scope>compile</scope>
+        </dependency>
+        <!-- Spring Boot Testcontainers — @ServiceConnection for DataSource, Redis, Kafka -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-testcontainers</artifactId>
             <scope>test</scope>
         </dependency>
     </dependencies>

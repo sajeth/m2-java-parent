@@ -12,33 +12,7 @@
     <packaging>pom</packaging>
     <name>m2-testcontainers-parent</name>
 
-    <properties>
-        <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
-        <!-- Testcontainers 2.x renamed modules (e.g. postgresql → testcontainers-postgresql). -->
-        <testcontainers.version>2.0.5</testcontainers.version>
-    </properties>
-
-    <dependencyManagement>
-        <dependencies>
-            <!-- Testcontainers BOM — manages all org.testcontainers artifact versions -->
-            <dependency>
-                <groupId>org.testcontainers</groupId>
-                <artifactId>testcontainers-bom</artifactId>
-                <version>${testcontainers.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
     <dependencies>
-        <!-- Spring Boot Testcontainers — @ServiceConnection auto-configures DataSource/Redis/Kafka etc. -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-testcontainers</artifactId>
-            <scope>test</scope>
-        </dependency>
-
         <!-- Testcontainers core -->
         <dependency>
             <groupId>org.testcontainers</groupId>

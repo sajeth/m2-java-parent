@@ -23,3 +23,11 @@ Full policy: [SECURITY.md](https://github.com/sajeth/m2-java-parent/blob/master/
 
 Property entries must include a `https://mvnrepository.com/artifact/...` comment
 link (see root [SECURITY.md](../SECURITY.md)).
+
+## Duplicate dependencies
+
+If two or more children of the same parent declare the same artifact, move that
+`<dependencies>` or `<dependencyManagement>` entry to the parent and delete the
+copies. Repeat up the hierarchy when the parent then shares it with a sibling.
+Keep a child copy only when scope, classifier, or exclusions differ. Full rule:
+[SECURITY.md](https://github.com/sajeth/m2-java-parent/blob/master/SECURITY.md).
