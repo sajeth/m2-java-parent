@@ -49,7 +49,8 @@
         <grpc.version>1.86.0</grpc.version>
         <!-- https://mvnrepository.com/artifact/com.google.protobuf/protobuf-java -->
         <protobuf.java.version>4.36.2</protobuf.java.version>
-        <protoc.version>4.35.1</protoc.version>
+        <!-- https://mvnrepository.com/artifact/com.google.protobuf/protoc -->
+        <protoc.version>4.36.2</protoc.version>
 
     </properties>
 
@@ -57,7 +58,7 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webflux-test</artifactId>
-            <scope>testCompile</scope>
+            <scope>test</scope>
         </dependency>
         <!-- Reactor Netty HTTP — used by QUIC and WebSocket modules -->
         <dependency>
