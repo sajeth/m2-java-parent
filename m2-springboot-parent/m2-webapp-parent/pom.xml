@@ -39,6 +39,18 @@
         <org.mapstruct.version>1.6.3</org.mapstruct.version>
         <!-- https://mvnrepository.com/artifact/com.tngtech.archunit/archunit-junit5-api -->
         <archunit.version>1.4.1</archunit.version>
+        <!-- https://mvnrepository.com/artifact/kr.motd.maven/os-maven-plugin -->
+        <kr.motvd.plugin>1.7.1</kr.motvd.plugin>
+        <!-- https://mvnrepository.com/artifact/org.xolstice.maven.plugins/protobuf-maven-plugin -->
+        <protobuf.maven.plugin>0.6.1</protobuf.maven.plugin>
+        <!-- https://mvnrepository.com/artifact/org.xolstice.maven.plugins/protobuf-maven-plugin -->
+        <protobuf.version>0.6.1</protobuf.version>
+        <!-- https://mvnrepository.com/artifact/io.grpc/grpc-bom -->
+        <grpc.version>1.86.0</grpc.version>
+        <!-- https://mvnrepository.com/artifact/com.google.protobuf/protobuf-java -->
+        <protobuf.java.version>4.36.2</protobuf.java.version>
+        <protoc.version>4.35.1</protoc.version>
+
     </properties>
 
     <dependencies>

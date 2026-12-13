@@ -12,23 +12,12 @@
     <packaging>pom</packaging>
     <name>m2-grpc-parent</name>
     <properties>
-        <!-- https://mvnrepository.com/artifact/io.grpc/grpc-bom -->
-        <grpc.version>1.86.0</grpc.version>
-        <!-- https://mvnrepository.com/artifact/com.google.protobuf/protobuf-java -->
-        <protobuf.java.version>4.36.2</protobuf.java.version>
         <!-- https://mvnrepository.com/artifact/net.serenity-bdd/serenity-junit5 -->
         <serenity.version>5.4.3</serenity.version>
-        <!-- https://mvnrepository.com/artifact/org.xolstice.maven.plugins/protobuf-maven-plugin -->
-        <protobuf.version>0.6.1</protobuf.version>
         <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-aivision -->
         <oci.java.sdk.aivision.version>3.104.0</oci.java.sdk.aivision.version>
-        <!-- https://mvnrepository.com/artifact/kr.motd.maven/os-maven-plugin -->
-        <kr.motvd.plugin>1.7.1</kr.motvd.plugin>
-        <!-- https://mvnrepository.com/artifact/org.xolstice.maven.plugins/protobuf-maven-plugin -->
-        <protobuf.maven.plugin>0.6.1</protobuf.maven.plugin>
         <!-- https://mvnrepository.com/artifact/com.thoughtworks.xstream/xstream -->
         <xstream.version>1.4.21</xstream.version>
-        <protoc.version>4.35.1</protoc.version>
     </properties>
     <dependencyManagement>
         <dependencies>
