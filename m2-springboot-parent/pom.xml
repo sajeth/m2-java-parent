@@ -63,6 +63,10 @@
         <io.jsonwebtoken.version>0.13.0</io.jsonwebtoken.version>
         <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
         <testcontainers.version>2.0.5</testcontainers.version>
+        <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-aivision -->
+        <oci.version>3.85.0</oci.version>
+        <!-- https://mvnrepository.com/artifact/org.bouncycastle/bcpkix-jdk18on -->
+        <bc.version>1.87</bc.version>
     </properties>
     <dependencyManagement>
 
