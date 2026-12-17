@@ -16,7 +16,7 @@
         <!-- https://mvnrepository.com/artifact/io.swagger.core.v3/swagger-core-jakarta -->
         <swagger.core.jakarta>2.2.54</swagger.core.jakarta>
         <!-- https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-starter-webmvc-ui -->
-        <springdoc.version>3.2.1</springdoc.version>
+        <springdoc.version>3.3.0</springdoc.version>
         <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-lang3 -->
         <commons.lang3.version>3.22.0</commons.lang3.version>
 
@@ -30,7 +30,7 @@
         <!-- https://mvnrepository.com/artifact/jakarta.annotation/jakarta.annotation-api -->
         <jakarta.version>3.0.0</jakarta.version>
         <!--https://mvnrepository.com/artifact/io.pebbletemplates/pebble/4.1.2 -->
-        <pebble.version>4.2.0</pebble.version>
+        <pebble.version>4.2.1</pebble.version>
         <!-- https://mvnrepository.com/artifact/org.springframework.grpc/spring-grpc-dependencies -->
         <spring-grpc.version>1.1.2</spring-grpc.version>
         <!-- https://mvnrepository.com/artifact/io.github.classgraph/classgraph -->
@@ -48,9 +48,9 @@
         <!-- https://mvnrepository.com/artifact/io.grpc/grpc-bom -->
         <grpc.version>1.86.0</grpc.version>
         <!-- https://mvnrepository.com/artifact/com.google.protobuf/protobuf-java -->
-        <protobuf.java.version>4.36.2</protobuf.java.version>
+        <protobuf.java.version>4.37.0</protobuf.java.version>
         <!-- https://mvnrepository.com/artifact/com.google.protobuf/protoc -->
-        <protoc.version>4.36.2</protoc.version>
+        <protoc.version>4.37.0</protoc.version>
 
     </properties>
 
