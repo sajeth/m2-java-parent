@@ -20,7 +20,7 @@
         <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-parent -->
         <spring.boot.version>4.2.0</spring.boot.version>
         <!-- https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-starter-webmvc-ui -->
-        <swagger.version>3.2.1</swagger.version>
+        <swagger.version>3.3.0</swagger.version>
         <!-- https://mvnrepository.com/artifact/org.yaml/snakeyaml -->
         <snakeyaml.version>2.7</snakeyaml.version>
         <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
@@ -52,9 +52,9 @@
         <!-- https://mvnrepository.com/artifact/org.springframework.kafka/spring-kafka -->
         <spring.kafka.version>4.2.0</spring.kafka.version>
         <!-- https://mvnrepository.com/artifact/at.yawk.lz4/lz4-java -->
-        <lz4.java.version>1.15.0</lz4.java.version>
+        <lz4.java.version>1.16.0</lz4.java.version>
         <!-- https://mvnrepository.com/artifact/io.opentelemetry/opentelemetry-api -->
-        <opentelemetry.api.version>1.68.0</opentelemetry.api.version>
+        <opentelemetry.api.version>1.69.0</opentelemetry.api.version>
         <!-- https://mvnrepository.com/artifact/org.assertj/assertj-core -->
         <assertj.version>4.0.0-M1</assertj.version>
         <!-- https://mvnrepository.com/artifact/org.modelmapper/modelmapper -->
@@ -64,7 +64,7 @@
         <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
         <testcontainers.version>2.0.5</testcontainers.version>
         <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-aivision -->
-        <oci.version>3.85.0</oci.version>
+        <oci.version>3.105.0</oci.version>
         <!-- https://mvnrepository.com/artifact/org.bouncycastle/bcpkix-jdk18on -->
         <bc.version>1.87</bc.version>
     </properties>
