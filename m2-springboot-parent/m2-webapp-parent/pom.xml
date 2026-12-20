@@ -24,9 +24,9 @@
         <serenity.version>5.4.3</serenity.version>
         <!-- Performance -->
         <!-- https://mvnrepository.com/artifact/io.gatling.highcharts/gatling-charts-highcharts -->
-        <gatling.version>3.16.1</gatling.version>
+        <gatling.version>3.17.0</gatling.version>
         <!-- https://mvnrepository.com/artifact/io.gatling/gatling-maven-plugin -->
-        <gatling.plugin.version>4.22.4</gatling.plugin.version>
+        <gatling.plugin.version>4.23.0</gatling.plugin.version>
         <!-- https://mvnrepository.com/artifact/jakarta.annotation/jakarta.annotation-api -->
         <jakarta.version>3.0.0</jakarta.version>
         <!--https://mvnrepository.com/artifact/io.pebbletemplates/pebble/4.1.2 -->
