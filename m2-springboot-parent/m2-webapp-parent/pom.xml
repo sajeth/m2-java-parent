@@ -48,9 +48,9 @@
         <!-- https://mvnrepository.com/artifact/io.grpc/grpc-bom -->
         <grpc.version>1.86.0</grpc.version>
         <!-- https://mvnrepository.com/artifact/com.google.protobuf/protobuf-java -->
-        <protobuf.java.version>4.37.0</protobuf.java.version>
+        <protobuf.java.version>4.37.1</protobuf.java.version>
         <!-- https://mvnrepository.com/artifact/com.google.protobuf/protoc -->
-        <protoc.version>4.37.0</protoc.version>
+        <protoc.version>4.37.1</protoc.version>
 
     </properties>
 
