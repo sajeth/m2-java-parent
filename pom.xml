@@ -76,7 +76,7 @@
         <!-- https://mvnrepository.com/artifact/org.cyclonedx/cyclonedx-maven-plugin -->
         <cyclonedx.plugin.version>2.9.3</cyclonedx.plugin.version>
         <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-source-plugin -->
-        <maven.source.version>3.4.0</maven.source.version>
+        <maven.source.version>3.5.0</maven.source.version>
         <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-enforcer-plugin -->
         <maven.enforcer.version>3.8.0</maven.enforcer.version>
         <maven.minimum.version>3.9.0</maven.minimum.version>
@@ -91,7 +91,7 @@
         <!-- https://mvnrepository.com/artifact/org.apache.maven.surefire/surefire-junit-platform -->
         <surfire.junit.platform>3.7.0</surfire.junit.platform>
         <!-- https://mvnrepository.com/artifact/org.codehaus.mojo/license-maven-plugin -->
-        <license.maven.plugin>2.10.1</license.maven.plugin>
+        <license.maven.plugin>2.11.0</license.maven.plugin>
         <!-- https://mvnrepository.com/artifact/org.codehaus.mojo/build-helper-maven-plugin -->
         <build.helper.plugin.version>3.9.0</build.helper.plugin.version>
     </properties>
