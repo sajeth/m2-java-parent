@@ -40,7 +40,7 @@
         <!-- https://mvnrepository.com/artifact/org.apache.kafka/kafka-clients -->
         <kafka.version>4.4.0</kafka.version>
         <!-- https://mvnrepository.com/artifact/com/fasterxml/jackson/jackson-bom — Jackson 2.x for transitive deps -->
-        <fasterxml.jackson.version>2.23.0</fasterxml.jackson.version>
+        <fasterxml.jackson.version>2.23.1</fasterxml.jackson.version>
         <!-- https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-annotations -->
         <fasterxml.jackson.annotations.version>2.23</fasterxml.jackson.annotations.version>
         <!-- https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk18on -->
