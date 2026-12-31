@@ -20,13 +20,13 @@
         <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-parent -->
         <spring.boot.version>4.2.1</spring.boot.version>
         <!-- https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-starter-webmvc-ui -->
-        <swagger.version>3.3.0</swagger.version>
+        <swagger.version>3.3.1</swagger.version>
         <!-- https://mvnrepository.com/artifact/org.yaml/snakeyaml -->
         <snakeyaml.version>2.7</snakeyaml.version>
         <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
         <testcontainers.version>2.0.5</testcontainers.version>
         <!-- https://mvnrepository.com/artifact/org.openapitools/openapi-generator-maven-plugin -->
-        <openapi-generator.version>7.28.0</openapi-generator.version>
+        <openapi-generator.version>7.29.0</openapi-generator.version>
         <!-- https://mvnrepository.com/artifact/org.mapstruct/mapstruct -->
         <org.mapstruct.version>1.6.3</org.mapstruct.version>
         <!-- https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-dependencies -->
@@ -64,7 +64,7 @@
         <!-- https://mvnrepository.com/artifact/org.testcontainers/testcontainers-bom -->
         <testcontainers.version>2.0.5</testcontainers.version>
         <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-aivision -->
-        <oci.version>3.105.0</oci.version>
+        <oci.version>3.105.1</oci.version>
         <!-- https://mvnrepository.com/artifact/org.bouncycastle/bcpkix-jdk18on -->
         <bc.version>1.87</bc.version>
     </properties>

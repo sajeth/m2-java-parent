@@ -15,7 +15,7 @@
         <!-- https://mvnrepository.com/artifact/net.serenity-bdd/serenity-junit5 -->
         <serenity.version>5.4.3</serenity.version>
         <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-aivision -->
-        <oci.java.sdk.aivision.version>3.105.0</oci.java.sdk.aivision.version>
+        <oci.java.sdk.aivision.version>3.105.1</oci.java.sdk.aivision.version>
         <!-- https://mvnrepository.com/artifact/com.thoughtworks.xstream/xstream -->
         <xstream.version>1.4.21</xstream.version>
     </properties>
