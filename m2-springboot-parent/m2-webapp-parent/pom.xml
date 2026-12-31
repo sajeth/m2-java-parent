@@ -36,7 +36,7 @@
         <!-- https://mvnrepository.com/artifact/io.github.classgraph/classgraph -->
         <classgraph.version>6.0.4</classgraph.version>
         <!-- https://mvnrepository.com/artifact/org.mapstruct/mapstruct -->
-        <org.mapstruct.version>1.6.3</org.mapstruct.version>
+        <org.mapstruct.version>1.7.0</org.mapstruct.version>
         <!-- https://mvnrepository.com/artifact/com.tngtech.archunit/archunit-junit5-api -->
         <archunit.version>1.5.1</archunit.version>
         <!-- https://mvnrepository.com/artifact/kr.motd.maven/os-maven-plugin -->

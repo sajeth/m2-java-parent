@@ -28,7 +28,7 @@
         <!-- https://mvnrepository.com/artifact/org.openapitools/openapi-generator-maven-plugin -->
         <openapi-generator.version>7.29.0</openapi-generator.version>
         <!-- https://mvnrepository.com/artifact/org.mapstruct/mapstruct -->
-        <org.mapstruct.version>1.6.3</org.mapstruct.version>
+        <org.mapstruct.version>1.7.0</org.mapstruct.version>
         <!-- https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-dependencies -->
         <spring-cloud.version>2026.0.1</spring-cloud.version>
         <!-- https://mvnrepository.com/artifact/org.springframework/spring-framework-bom -->
@@ -52,7 +52,7 @@
         <!-- https://mvnrepository.com/artifact/org.springframework.kafka/spring-kafka -->
         <spring.kafka.version>4.2.1</spring.kafka.version>
         <!-- https://mvnrepository.com/artifact/at.yawk.lz4/lz4-java -->
-        <lz4.java.version>1.16.0</lz4.java.version>
+        <lz4.java.version>1.17.0</lz4.java.version>
         <!-- https://mvnrepository.com/artifact/io.opentelemetry/opentelemetry-api -->
         <opentelemetry.api.version>1.69.1</opentelemetry.api.version>
         <!-- https://mvnrepository.com/artifact/org.assertj/assertj-core -->
