@@ -52,7 +52,7 @@
         <!-- https://mvnrepository.com/artifact/org.springframework.kafka/spring-kafka -->
         <spring.kafka.version>4.2.1</spring.kafka.version>
         <!-- https://mvnrepository.com/artifact/at.yawk.lz4/lz4-java -->
-        <lz4.java.version>1.17.0</lz4.java.version>
+        <lz4.java.version>1.17.1</lz4.java.version>
         <!-- https://mvnrepository.com/artifact/io.opentelemetry/opentelemetry-api -->
         <opentelemetry.api.version>1.69.1</opentelemetry.api.version>
         <!-- https://mvnrepository.com/artifact/org.assertj/assertj-core -->
